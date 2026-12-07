@@ -1,0 +1,89 @@
+body{
+    font-family: 'sans-serif';
+    margin: 0;
+    line-height: 1.5;
+}
+*{
+    box-sizing: border-box;
+    margin: 0;
+}
+.popup_box{
+	position: fixed;
+	height: 100%;
+	width: 100%;
+	left: 0;
+	top:0;
+	background-color: rgba(0,0,0,0.5);
+	z-index: 500;
+	visibility: hidden;
+	opacity:0;
+	transition: all 0.5s ease-in-out;
+}
+.popup_box.open{
+    visibility: visible;
+      opacity:1;	
+  }
+  .popup_box .popup_content{
+	background-color: #3aafa9;
+	width: 400px;
+    height: 300px;
+	position: absolute;
+	left: 50%;
+	top:50%;
+	transform: translate(-50%,-50%);
+	border-radius: 8px;
+}
+.popup_box .popup_header{
+	padding: 20px 40px 15px 15px;
+	border-bottom: 1px solid #def2f1;
+}
+
+.popup_box .popup_header .popup_close_icon{
+	position: absolute;
+    height: 30px;
+    width: 30px;
+    text-align: center;
+    color: #000000;
+    font-size: 28px;
+    line-height: 30px;
+    right: 5px;
+    top: 5px;
+    cursor: pointer;
+}
+.popup_box .popup_body{
+	padding: 20px;
+	max-height: 300px;
+	overflow-y: auto;
+}
+.popup_box .popup_footer{
+	/*padding: 20px;
+    margin: 5px;*/
+	text-align: center;
+    padding: 25px 40px 15px 15px;
+	border-bottom: 1px solid #def2f1;
+}
+.popup_box .popup_footer .btn{
+	padding: 8px 15px;
+	border:1px solid #3aafa9;
+	color:#000000;
+	font-size: 16px;
+	background-color: #2b7a78;
+	cursor: pointer;
+	border-radius: 4px;
+}
+.popup_box .popup_footer .btn:focus{
+	outline: none;
+}
+@media(max-width: 767px){
+	.services .service-items .item{
+	  flex:0 0 100%;
+      max-width: 100%;
+   }
+   .popup-box .popup-content{
+   	 width: calc(100% - 30px);
+   }
+}
+
+.studentBtn, .teacherBtn{
+    margin : 20px;
+}

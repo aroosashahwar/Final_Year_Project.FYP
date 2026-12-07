@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {{>quizapp}}
+    <title>Quiz</title>
+    
+</head>
+<body>
+    <div class="start_btn">
+        <button>Start Quiz</button></div>
+
+    <div class="info_box">
+        <div class="info_title">
+            <span>Some rules of this quiz</span>
+        </div>
+            <div class="info_list">
+            <div class="info">1. You will have <span>60 sec</span> for each question.</div>
+            <div class="info">2. Once you select your answer, you cannot reselect.</div>
+            <div class="info">3. You can't exist from the quiz when playing.</div>
+            <div class="info">4. You can reply your quiz for multiple times.</div>
+            <div class="info">5. You will get your score after attempting your quiz.</div>
+        </div>
+
+    <div class="buttons">
+        <button class="quit">Exist Game</button>
+        <button class="restart">Continue</button>
+    </div>
+</div>
+
+<div class="quiz_box">
+    <header>
+        <div class="title">
+            Edufy DSA Quiz
+        </div>
+        <div class="timer">
+            <div class="time_text">
+                <!--fetch titlename (name) from database which we defined-->
+            </div>
+            <div class="timer_min">
+            </div>
+        </div>
+        <div class="time_line"></div>
+    </header>
+
+    <section>
+        <div class="que_text"> <!--questions --> </div>
+        <div class="option_list">
+            <div class="option"><!--Options--> </div>
+    </section>
+
+    <footer>
+        <div class="total_que"> <!--number of questions--> </div>
+        <button class="next_btn">Next Que</button>
+        <button class="show_result">Show Result</button>
+    </footer>
+</div>
+
+        <!-- Result Box -->
+        <div class="result_box">
+            <div class="icon">
+                <i class="fa-solid fa-crown"></i>
+            </div>
+        <div class="complete-text">
+        You have completed the Quiz!
+    </div>
+    <div class="score_text">
+        <!--score will be calculated through js-->
+    </div>
+    <div class="buttons">
+        <button class="restart">Reply Quiz</button>
+        <button class="quit">Quit Quiz</button>
+    </div>
+</div>
+
+<!--<script src="/js/quizapp.js"></script>
+<script src="/js/question.js"></script>-->
+<script src="/js/pending.js"></script>
+<script src="https://kit.fontawesome.com/10ed1736d3.js"></script>
+
+</body>
+</html>
+

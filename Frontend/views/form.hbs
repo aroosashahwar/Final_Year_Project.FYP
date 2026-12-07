@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    {{>header}}
+    <title>Form Animation</title>
+</head>
+
+<body>
+    <!--{{>navbr}}-->
+    <div class="container" id="container">
+
+        <div class="form-container sign-up">
+            <form id="signupForm" method="post">
+                <h2>Create Account</h2>
+                    <div class="social-icons">
+                    <a href="#" class="icon">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#" class="icon">
+                        <i class="fa-regular fa-envelope"></i>
+                    </a>
+
+                    <a href="#" class="icon">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                </div>
+
+                <input type="text" name="username" placeholder="Name">
+                    <i class="fa-regular fa-user"></i>
+
+                <input type="email" name="email" placeholder="Email">
+                <i class="fa-regular fa-envelope"></i>
+
+                <input type="password" name="password" placeholder="Password">
+                    <i class="fa-solid fa-lock"></i>
+
+                <input type="text" name="university" placeholder="University">
+                 <i class="fa-solid fa-building-columns"></i>
+                        <button type="submit" id="signupButton">SIGN UP</button>
+            </form>
+        </div>
+
+                <!--SignIN-->
+        <div class="form-container sign-In">
+            <form action="/login" method="post">
+                <h2>Sign in To Edufy</h2>
+                <div class="social-icons">
+                    <a href="#" class="icon">
+                        <i class="fa-brands fa-facebook"></i>
+                    </a>
+
+                    <a href="#" class="icon">
+                        <i class="fa-regular fa-envelope"></i>
+                    </a>
+
+                    <a href="#" class="icon">
+                        <i class="fa-brands fa-linkedin"></i>
+                    </a>
+                </div>
+
+                <input type="email" name = "email" placeholder="Email"><i class="fa-regular fa-envelope"></i>
+                <input type="password" name = "password" placeholder="Password"><i class="fa-solid fa-lock"></i>
+                 <div class="forgot">
+                    <a href="\forgetpassword">Forgot password?</a> 
+                </div>
+                        <button>SIGN IN</button>
+            </form>
+        </div>
+
+        <!--Toggle container-->
+        <div class="toggle-container">
+            
+            <div class="toggle">
+
+                
+                <div class="logo logo-left">
+                    <img src="/images/edufy.jpeg" alt=""></div>
+
+                    <div class="logo logo-right">
+                        <img src="/images/edufy.jpeg" alt=""></div>
+               
+
+                <div class="toggle-panel toggle-left">
+                    <h1>WELCOME BACK!</h1>
+                    <p>To keep connected with us please login with your personal information</p>
+                    <button class="hidden" id="login">SIGN IN</button>
+                </div>
+
+                <div class="toggle-panel toggle-right">
+                    <h1>HELLO, FRIENDS!</h1>
+                    <p>Enter your personal details and start your journey with us</p>
+                    <button class="hidden" id="register">SIGN UP</button>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+    <script src="https://kit.fontawesome.com/c3c57f15c6.js" crossorigin="anonymous"></script>
+    <script src="/js/form.js"></script>
+    <script src="/js/signup.js"></script>
+</body>
+</html>
